@@ -1,0 +1,45 @@
+# SHaRe depth-free sparse-stereo variant configuration (binocular surface refinement without dense depth)
+model_name: share_sparse
+description: "SHaRe Sparse-Stereo: Depth-free binocular surface refinement for fast 3D hand reconstruction"
+
+# No dense stereo depth frontend; dual-eye surface refinement operates directly on left/right FPN features
+stereo_backend: none
+
+# Global visual backbone and 44-query Transformer decoder
+img_h: 384
+img_w: 512
+grid_h: 24
+grid_w: 32
+d_model: 512
+n_layers: 6
+n_heads: 8
+dropout: 0.05
+dino_dim: 1024
+use_multiscale: true
+
+# Coarse pose heads
+use_depth_conf_head: true
+depth_conf_soft_floor: -4.6
+use_aux_joints: true
+use_go_eye6: true
+
+# Dual-eye 1/4-stride FPN surface refinement
+use_surface_sampler: true
+use_right_surface_feat: true
+fpn_ch: 64
+n_surface_verts: 64
+surface_refine_steps: 2
+detach_ref_pts: false
+
+# Point-First uncertainty and residual pose head
+use_point_first: true
+use_kabsch_orient: true
+kabsch_detach: true
+kabsch_blend_residual: true
+prune_kabsch: true
+detach_pf_root: true
+
+# Causal pose-space temporal refiner (0.14M params)
+use_causal_pose_smoother: true
+smoother_max_alpha: 0.70
+smoother_max_dt_s: 0.08

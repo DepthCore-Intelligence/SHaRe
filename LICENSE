@@ -1,0 +1,44 @@
+SHaRe Non-Commercial Research License for Code
+
+Copyright 2026 DepthCore Intelligence and SHaRe Contributors
+
+1. Scope and permission
+
+This license covers the original SHaRe source code, model implementations,
+scripts and configurations distributed with this license (the "Code").
+The copyright holders grant you a worldwide, non-exclusive, royalty-free
+license to use, copy, modify and redistribute the Code, in source or
+binary form, solely for non-commercial research, education and evaluation.
+You may publish the results of that work.
+
+2. Commercial licensing
+
+Commercial use requires a separate written license from DepthCore. Contact
+DepthCore at https://github.com/DepthCore-Intelligence to request one.
+
+Commercial use includes using the Code or a modified version for commercial
+advantage or financial gain, including developing or testing commercial
+products, building commercial models or SDKs, providing paid APIs or
+services, and processing or annotating data for commercial purposes.
+This restriction applies even if you supply your own model weights or
+use the Code only internally.
+
+3. Redistribution
+
+When redistributing the Code or a derivative work, include this license,
+retain the copyright and attribution notices, identify your changes and
+keep the Code and its modifications under these terms. Do not imply
+endorsement by DepthCore or the contributors.
+
+4. Other rights
+
+Model weights are licensed separately. Third-party materials remain
+subject to their own licenses. No patent or trademark rights are granted.
+Nothing in this license limits rights you have under applicable law
+independently of this license.
+
+5. Warranty and liability
+
+The Code is provided "as is", without warranties of any kind. To the extent
+permitted by law, the copyright holders and contributors are not liable
+for claims or damages arising from use of the Code.

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "share-hands"
+version = "1.0.0"
+description = "SHaRe: Stereo 3D Hand Reconstruction from Egocentric Videos in the Wild"
+readme = "README.md"
+license = "LicenseRef-SHaRe-Non-Commercial"
+license-files = ["LICENSE", "LICENSE_WEIGHTS.md"]
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.4.0",
+    "numpy>=1.24.0",
+    "pyyaml>=6.0",
+    "pillow>=10.0.0",
+    "opencv-python>=4.8.0",
+    "huggingface_hub>=0.34.0",
+    "safetensors>=0.4.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.urls]
+Homepage = "https://depthcore-intelligence.github.io/SHaRe/"
+Repository = "https://github.com/DepthCore-Intelligence/SHaRe"
+Paper = "https://arxiv.org/abs/2612.49221"
+Weights = "https://huggingface.co/WalkerCH/SHaRe"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["share*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
